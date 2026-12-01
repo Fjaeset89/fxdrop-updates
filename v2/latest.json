@@ -1,10 +1,10 @@
 {
-  "version": "1.2.36",
-  "notes": "Smart paste is fast on long timelines",
-  "bundle": "releases/fxdrop-1.2.36.bundle",
-  "sha256": "604cd178ade821bca16bc6b723035453d874fc9928b262decad1dfde42a8aa60",
-  "size": 615854,
+  "version": "1.2.37",
+  "notes": "Smart paste adds a track quickly on long timelines",
+  "bundle": "releases/fxdrop-1.2.37.bundle",
+  "sha256": "93e601d45459423c666b790dd982b04773badf658cb7140a9442cfa3ded594a7",
+  "size": 616884,
   "minElectron": "44.0.0",
-  "date": "2026-11-25T09:03:17.777Z",
-  "signature": "D7gvGIX7y3Oe0X9z/u3DH4VfMSgffvTO9om3s+GCT+kUH3A5BRDZpdz4u6xAYySTM0p3dS3dSTbt8VO2nb+wCg=="
+  "date": "2026-12-01T11:31:46.676Z",
+  "signature": "xX6Btw1jBccNso47DMX/qxf99tuBHy9iF29x5JVd0RSSqu3zi7W++uhNmWE29dQDU2eyCWth50Y4EwjFiypvDQ=="
 }
