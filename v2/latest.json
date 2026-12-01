@@ -1,10 +1,10 @@
 {
-  "version": "1.2.38",
-  "notes": "Ready-made subtitles (search sub) and Subtitle check",
-  "bundle": "releases/fxdrop-1.2.38.bundle",
-  "sha256": "d7b206e56b69d9b998330fb46a5cddb28c8f354688212eb8e29e3b3b477e41d9",
-  "size": 1359821,
+  "version": "1.2.39",
+  "notes": "Spelling check for subtitles (search spell)",
+  "bundle": "releases/fxdrop-1.2.39.bundle",
+  "sha256": "cafe0917b2f4fb4dc98680e0fd1aee05979a658ff2bf8167ac96034ae30f827b",
+  "size": 1657459,
   "minElectron": "44.0.0",
-  "date": "2026-12-01T22:23:10.663Z",
-  "signature": "7DYJwiEOnXfGcHALsncPAnBO74wJ9/0mNM0m7uUDhxfr8V2eGSP5DKZP7C/w47+wRQp9CRjhsUeD0XudIwLFAg=="
+  "date": "2026-12-01T23:02:14.035Z",
+  "signature": "4U308A3471JNmrHi3lgx9V3hmQgdfRR/Hr5KQE+wGcP5WW8Hk4zV02afEX04NFerBY3dwCZSJRnbrkgGbEhaBg=="
 }
