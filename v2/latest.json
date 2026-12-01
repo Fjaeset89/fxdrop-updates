@@ -1,10 +1,10 @@
 {
-  "version": "1.2.37",
-  "notes": "Smart paste adds a track quickly on long timelines",
-  "bundle": "releases/fxdrop-1.2.37.bundle",
-  "sha256": "93e601d45459423c666b790dd982b04773badf658cb7140a9442cfa3ded594a7",
-  "size": 616884,
+  "version": "1.2.38",
+  "notes": "Ready-made subtitles (search sub) and Subtitle check",
+  "bundle": "releases/fxdrop-1.2.38.bundle",
+  "sha256": "d7b206e56b69d9b998330fb46a5cddb28c8f354688212eb8e29e3b3b477e41d9",
+  "size": 1359821,
   "minElectron": "44.0.0",
-  "date": "2026-12-01T11:31:46.676Z",
-  "signature": "xX6Btw1jBccNso47DMX/qxf99tuBHy9iF29x5JVd0RSSqu3zi7W++uhNmWE29dQDU2eyCWth50Y4EwjFiypvDQ=="
+  "date": "2026-12-01T22:23:10.663Z",
+  "signature": "7DYJwiEOnXfGcHALsncPAnBO74wJ9/0mNM0m7uUDhxfr8V2eGSP5DKZP7C/w47+wRQp9CRjhsUeD0XudIwLFAg=="
 }
