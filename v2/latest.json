@@ -1,10 +1,10 @@
 {
-  "version": "1.2.39",
-  "notes": "Spelling check for subtitles (search spell)",
-  "bundle": "releases/fxdrop-1.2.39.bundle",
-  "sha256": "cafe0917b2f4fb4dc98680e0fd1aee05979a658ff2bf8167ac96034ae30f827b",
-  "size": 1657459,
+  "version": "1.2.40",
+  "notes": "One Subtitle check with spelling, grammar and punctuation",
+  "bundle": "releases/fxdrop-1.2.40.bundle",
+  "sha256": "6b40a45fad72476a04149e76f8cb6c1f0aa5d4d96a1b3aa94f9d7619c708e9a2",
+  "size": 1660928,
   "minElectron": "44.0.0",
-  "date": "2026-12-01T23:02:14.035Z",
-  "signature": "4U308A3471JNmrHi3lgx9V3hmQgdfRR/Hr5KQE+wGcP5WW8Hk4zV02afEX04NFerBY3dwCZSJRnbrkgGbEhaBg=="
+  "date": "2026-12-02T11:01:04.401Z",
+  "signature": "FfRQEPMdFy3Y2wJpdfuGtJlC5TTaoWlyhWJNiDLCRk+zlcprJokaEUgoBASodY73Zah9zt3xRuIE4RCxk3+6AA=="
 }
