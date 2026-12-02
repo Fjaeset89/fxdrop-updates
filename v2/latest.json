@@ -1,10 +1,10 @@
 {
-  "version": "1.2.41",
-  "notes": "Subtitle check fixes the words itself + optional AI proofreader on your PC",
-  "bundle": "releases/fxdrop-1.2.41.bundle",
-  "sha256": "86055d1564e701c19d68ab1dff76cacf31fd2db96821ea04c15d691042cb5f3c",
-  "size": 1677369,
+  "version": "1.2.42",
+  "notes": "Subtitles for In/Out: Premiere transcribes your In/Out, FX Drop makes checked subtitles",
+  "bundle": "releases/fxdrop-1.2.42.bundle",
+  "sha256": "a9fe98335cf82b86b2660df3682a9c802e75127dd8d27aa1376513f128c1e259",
+  "size": 1698709,
   "minElectron": "44.0.0",
-  "date": "2026-12-02T21:47:52.742Z",
-  "signature": "VqxGLLq9Gw2UQ8m12CTGw4300jlalppesgF1Gz8SlYdxDiZW95ezivzmbwbnoCjTHfqcOQ6N7+R2G09951zIBw=="
+  "date": "2026-12-02T23:10:24.005Z",
+  "signature": "NcTtVHQnxwK6nV4p9C/c7pym71pu55Z1AdGCUx52T9Rdwz+Sxztem8xBEahxFE7PRUchPQhcUqhSFDzow8dVDA=="
 }
