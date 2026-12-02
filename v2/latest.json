@@ -1,10 +1,10 @@
 {
-  "version": "1.2.40",
-  "notes": "One Subtitle check with spelling, grammar and punctuation",
-  "bundle": "releases/fxdrop-1.2.40.bundle",
-  "sha256": "6b40a45fad72476a04149e76f8cb6c1f0aa5d4d96a1b3aa94f9d7619c708e9a2",
-  "size": 1660928,
+  "version": "1.2.41",
+  "notes": "Subtitle check fixes the words itself + optional AI proofreader on your PC",
+  "bundle": "releases/fxdrop-1.2.41.bundle",
+  "sha256": "86055d1564e701c19d68ab1dff76cacf31fd2db96821ea04c15d691042cb5f3c",
+  "size": 1677369,
   "minElectron": "44.0.0",
-  "date": "2026-12-02T11:01:04.401Z",
-  "signature": "FfRQEPMdFy3Y2wJpdfuGtJlC5TTaoWlyhWJNiDLCRk+zlcprJokaEUgoBASodY73Zah9zt3xRuIE4RCxk3+6AA=="
+  "date": "2026-12-02T21:47:52.742Z",
+  "signature": "VqxGLLq9Gw2UQ8m12CTGw4300jlalppesgF1Gz8SlYdxDiZW95ezivzmbwbnoCjTHfqcOQ6N7+R2G09951zIBw=="
 }
