@@ -1,10 +1,10 @@
 {
-  "version": "1.2.43",
-  "notes": "Subtitles for In/Out: only the lines worth a look, quiet fixes, never rewords",
-  "bundle": "releases/fxdrop-1.2.43.bundle",
-  "sha256": "2d46b870efc2fd1c4e719a56529b8db3475487b5bd3df96b85e9991cf8e8dac2",
-  "size": 1702494,
+  "version": "1.2.44",
+  "notes": "Subtitles for In/Out keep poker hands together (ace queen, queen of spades, pocket kings)",
+  "bundle": "releases/fxdrop-1.2.44.bundle",
+  "sha256": "2ea14ef56fa1b6e3eac80623b828a5ee2e1718f8bb04c435ff303a5d24533c56",
+  "size": 1706980,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T09:19:16.757Z",
-  "signature": "4c8uqKZW7M/6imNbiQQOK9j+6goD8CKOFps3Nkm3ZtkWIUuX5i/uh9C4vsNLlQgKGhXd0sklqGZa7QvlD6klAg=="
+  "date": "2026-12-03T09:54:10.138Z",
+  "signature": "25AeZ2oQNA64I6RuOjuAdzwrQQYuT0lM6B4huFPN0dAvudxsQlPEeGcdCx7Mn7iL2Wf6Km0LsqYJYGdmEs8SBQ=="
 }
