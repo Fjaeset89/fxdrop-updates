@@ -1,10 +1,10 @@
 {
-  "version": "1.2.50",
-  "notes": "Subtitles come up when the words are said (timed by the sound itself, no subtitle over silence, long two-liners split). Small corner window with % per step while it works.",
-  "bundle": "releases/fxdrop-1.2.50.bundle",
-  "sha256": "ad00a3b888d2557704cbd4e4a923a832ba67902c784dc7c78a6c1bc6d2c4ee1a",
-  "size": 1754482,
+  "version": "1.2.51",
+  "notes": "Subtitles for In/Out: the spinning circle in the small window goes smoothly all the way round.",
+  "bundle": "releases/fxdrop-1.2.51.bundle",
+  "sha256": "0bd35523fe04a77291f33e267526124b26a0c47f6f99e56f9653dd85c18de7d7",
+  "size": 1754989,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T16:44:11.877Z",
-  "signature": "6fDbP/s+sUE6kaBPOhjB/IaoT+f0KzsD2Jofwqxl74+BbdfvdVEPqSAKwUzaaaXbaSEHI5tmK/VURAZI+DrxBA=="
+  "date": "2026-12-03T17:20:54.733Z",
+  "signature": "xXxSPNN6xivHX/KYd58WwQ6uQDf26XvOFdT6l7qJGjo4RduCEsRGgxNlL6yl7eLLmqGWorcqhrxFiiSYnFoPDQ=="
 }
