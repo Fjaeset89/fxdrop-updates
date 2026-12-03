@@ -1,10 +1,10 @@
 {
-  "version": "1.2.42",
-  "notes": "Subtitles for In/Out: Premiere transcribes your In/Out, FX Drop makes checked subtitles",
-  "bundle": "releases/fxdrop-1.2.42.bundle",
-  "sha256": "a9fe98335cf82b86b2660df3682a9c802e75127dd8d27aa1376513f128c1e259",
-  "size": 1698709,
+  "version": "1.2.43",
+  "notes": "Subtitles for In/Out: only the lines worth a look, quiet fixes, never rewords",
+  "bundle": "releases/fxdrop-1.2.43.bundle",
+  "sha256": "2d46b870efc2fd1c4e719a56529b8db3475487b5bd3df96b85e9991cf8e8dac2",
+  "size": 1702494,
   "minElectron": "44.0.0",
-  "date": "2026-12-02T23:10:24.005Z",
-  "signature": "NcTtVHQnxwK6nV4p9C/c7pym71pu55Z1AdGCUx52T9Rdwz+Sxztem8xBEahxFE7PRUchPQhcUqhSFDzow8dVDA=="
+  "date": "2026-12-03T09:19:16.757Z",
+  "signature": "4c8uqKZW7M/6imNbiQQOK9j+6goD8CKOFps3Nkm3ZtkWIUuX5i/uh9C4vsNLlQgKGhXd0sklqGZa7QvlD6klAg=="
 }
