@@ -1,10 +1,10 @@
 {
-  "version": "1.2.48",
-  "notes": "Subtitles listen for poker talk themselves (Whisper on this PC)",
-  "bundle": "releases/fxdrop-1.2.48.bundle",
-  "sha256": "2db4d77c0079dfc675c66301377915958c1b655d5fe7156b61975086b4700bce",
-  "size": 1741812,
+  "version": "1.2.49",
+  "notes": "Subtitles for In/Out: script object error fixed",
+  "bundle": "releases/fxdrop-1.2.49.bundle",
+  "sha256": "259f643f2dd211664ef60315d1a75aef33ea72549c435d204fb09f2b472bc14b",
+  "size": 1743842,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T15:54:21.151Z",
-  "signature": "edIPGcKMSoaO8NSDuZW0+0MQhwUQ9ai/ekTz9+2ByAeG4NUBvqdwxpMfzdFEQFgqaGKT12OgOjhkBwR83tjLBQ=="
+  "date": "2026-12-03T16:05:11.561Z",
+  "signature": "mUP4Ij5G64da1a12c/+vyaSWT+ygIljxHk+iIqC6SR/IP2H7sIqvLC+gRACOPFnmEYyNVsEqbn5Y3+MmzQlLCQ=="
 }
