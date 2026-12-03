@@ -1,10 +1,10 @@
 {
-  "version": "1.2.44",
-  "notes": "Subtitles for In/Out keep poker hands together (ace queen, queen of spades, pocket kings)",
-  "bundle": "releases/fxdrop-1.2.44.bundle",
-  "sha256": "2ea14ef56fa1b6e3eac80623b828a5ee2e1718f8bb04c435ff303a5d24533c56",
-  "size": 1706980,
+  "version": "1.2.45",
+  "notes": "Subtitles for In/Out now plans all subtitles at once: pauses count more than Premiere's full stops, no word in the wrong subtitle, no 'and'/'the' endings or split numbers, poker words like 'blinds' only flagged when very unsure.",
+  "bundle": "releases/fxdrop-1.2.45.bundle",
+  "sha256": "0ff00dc19b938eeb1900491bf7f6362f8a82e521b9da530183af8f31257fd841",
+  "size": 1712425,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T09:54:10.138Z",
-  "signature": "25AeZ2oQNA64I6RuOjuAdzwrQQYuT0lM6B4huFPN0dAvudxsQlPEeGcdCx7Mn7iL2Wf6Km0LsqYJYGdmEs8SBQ=="
+  "date": "2026-12-03T12:02:58.422Z",
+  "signature": "53w4SfBauXKu1mJF25JkSsi2n1l77owHgXhRY/tTfWmBl+NOdthZR7pn6b50P4A/oj8wOQh+vOfsjCBsicRjBQ=="
 }
