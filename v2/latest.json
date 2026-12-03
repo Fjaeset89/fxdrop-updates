@@ -1,10 +1,10 @@
 {
-  "version": "1.2.46",
-  "notes": "Subtitles know poker talk: misheard poker words fixed and written short (AT, KT, ATs, QQ, 85bb, 3-bet, 4-betting, check-raises); guesses shown for a look.",
-  "bundle": "releases/fxdrop-1.2.46.bundle",
-  "sha256": "0043f5da3cb3b8890edcecc96b250d8080fbaccea323358a7eeac1a67a843c21",
-  "size": 1726580,
+  "version": "1.2.47",
+  "notes": "No late spam after Premiere stalls; smart paste restores targets",
+  "bundle": "releases/fxdrop-1.2.47.bundle",
+  "sha256": "68107d2994634340383765ee69d1a3dcf401214d294cf7f6e29d43f95341635c",
+  "size": 1728404,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T14:35:02.503Z",
-  "signature": "tLh7mASsgUms5iJctvytAFlZQH5Twy0zs2cF4dkVpPM7+HoAHAba3aJSgRAOyqlOfGqpb1/5F70fbeJLB8EiAQ=="
+  "date": "2026-12-03T15:29:56.422Z",
+  "signature": "tmJ3vurQkTyQg36WX9w4GmPKnlYfPgEQ0iWlXoko0JSFtBlVWumNApeORpzPe21T1u65rAcodKIRmKyfVTzMCw=="
 }
