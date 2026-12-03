@@ -1,10 +1,10 @@
 {
-  "version": "1.2.45",
-  "notes": "Subtitles for In/Out now plans all subtitles at once: pauses count more than Premiere's full stops, no word in the wrong subtitle, no 'and'/'the' endings or split numbers, poker words like 'blinds' only flagged when very unsure.",
-  "bundle": "releases/fxdrop-1.2.45.bundle",
-  "sha256": "0ff00dc19b938eeb1900491bf7f6362f8a82e521b9da530183af8f31257fd841",
-  "size": 1712425,
+  "version": "1.2.46",
+  "notes": "Subtitles know poker talk: misheard poker words fixed and written short (AT, KT, ATs, QQ, 85bb, 3-bet, 4-betting, check-raises); guesses shown for a look.",
+  "bundle": "releases/fxdrop-1.2.46.bundle",
+  "sha256": "0043f5da3cb3b8890edcecc96b250d8080fbaccea323358a7eeac1a67a843c21",
+  "size": 1726580,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T12:02:58.422Z",
-  "signature": "53w4SfBauXKu1mJF25JkSsi2n1l77owHgXhRY/tTfWmBl+NOdthZR7pn6b50P4A/oj8wOQh+vOfsjCBsicRjBQ=="
+  "date": "2026-12-03T14:35:02.503Z",
+  "signature": "tLh7mASsgUms5iJctvytAFlZQH5Twy0zs2cF4dkVpPM7+HoAHAba3aJSgRAOyqlOfGqpb1/5F70fbeJLB8EiAQ=="
 }
