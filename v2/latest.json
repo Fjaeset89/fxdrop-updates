@@ -1,10 +1,10 @@
 {
-  "version": "1.2.47",
-  "notes": "No late spam after Premiere stalls; smart paste restores targets",
-  "bundle": "releases/fxdrop-1.2.47.bundle",
-  "sha256": "68107d2994634340383765ee69d1a3dcf401214d294cf7f6e29d43f95341635c",
-  "size": 1728404,
+  "version": "1.2.48",
+  "notes": "Subtitles listen for poker talk themselves (Whisper on this PC)",
+  "bundle": "releases/fxdrop-1.2.48.bundle",
+  "sha256": "2db4d77c0079dfc675c66301377915958c1b655d5fe7156b61975086b4700bce",
+  "size": 1741812,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T15:29:56.422Z",
-  "signature": "tmJ3vurQkTyQg36WX9w4GmPKnlYfPgEQ0iWlXoko0JSFtBlVWumNApeORpzPe21T1u65rAcodKIRmKyfVTzMCw=="
+  "date": "2026-12-03T15:54:21.151Z",
+  "signature": "edIPGcKMSoaO8NSDuZW0+0MQhwUQ9ai/ekTz9+2ByAeG4NUBvqdwxpMfzdFEQFgqaGKT12OgOjhkBwR83tjLBQ=="
 }
