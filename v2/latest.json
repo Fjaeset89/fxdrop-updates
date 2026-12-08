@@ -1,10 +1,10 @@
 {
-  "version": "1.2.51",
-  "notes": "Subtitles for In/Out: the spinning circle in the small window goes smoothly all the way round.",
-  "bundle": "releases/fxdrop-1.2.51.bundle",
-  "sha256": "0bd35523fe04a77291f33e267526124b26a0c47f6f99e56f9653dd85c18de7d7",
-  "size": 1754989,
+  "version": "1.2.52",
+  "notes": "Behind the scenes: Claude can export a timeline as XML and bring an edited copy back as a new sequence",
+  "bundle": "releases/fxdrop-1.2.52.bundle",
+  "sha256": "4438836263009a02f0948504139f4f0ea19b242d92a60effb7c90ee6b54c2c19",
+  "size": 1756617,
   "minElectron": "44.0.0",
-  "date": "2026-12-03T17:20:54.733Z",
-  "signature": "xXxSPNN6xivHX/KYd58WwQ6uQDf26XvOFdT6l7qJGjo4RduCEsRGgxNlL6yl7eLLmqGWorcqhrxFiiSYnFoPDQ=="
+  "date": "2026-12-08T23:38:52.558Z",
+  "signature": "46bfF/oXBhU6CXcPi9rT2U37S1+RNEylJhvQzXI+hLVWS9BX1Mw5Lsorv1kBE+IIIWSKDX5qYiYI+7IoaY4dBw=="
 }
