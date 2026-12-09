@@ -1,10 +1,10 @@
 {
-  "version": "1.2.52",
-  "notes": "Behind the scenes: Claude can export a timeline as XML and bring an edited copy back as a new sequence",
-  "bundle": "releases/fxdrop-1.2.52.bundle",
-  "sha256": "4438836263009a02f0948504139f4f0ea19b242d92a60effb7c90ee6b54c2c19",
-  "size": 1756617,
+  "version": "1.2.53",
+  "notes": "Subtitles for In/Out: a new subtitle starts when another person talks; short replies share it as dialogue",
+  "bundle": "releases/fxdrop-1.2.53.bundle",
+  "sha256": "86638b2ef7db2036d72ae82d7386bc65eb87c2734e486142589c239ce00d0531",
+  "size": 1758569,
   "minElectron": "44.0.0",
-  "date": "2026-12-08T23:38:52.558Z",
-  "signature": "46bfF/oXBhU6CXcPi9rT2U37S1+RNEylJhvQzXI+hLVWS9BX1Mw5Lsorv1kBE+IIIWSKDX5qYiYI+7IoaY4dBw=="
+  "date": "2026-12-09T13:16:14.187Z",
+  "signature": "3iBRC3shAP5b7O/DO1mn9+37MkOJB0MctjkHTd+sH6xrPAXu4oZJyMRvkYvqB9ztFAVVaGwyGrT6GCvPfoPBBA=="
 }
