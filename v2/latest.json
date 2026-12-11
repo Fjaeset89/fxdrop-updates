@@ -1,10 +1,10 @@
 {
-  "version": "1.2.53",
-  "notes": "Subtitles for In/Out: a new subtitle starts when another person talks; short replies share it as dialogue",
-  "bundle": "releases/fxdrop-1.2.53.bundle",
-  "sha256": "86638b2ef7db2036d72ae82d7386bc65eb87c2734e486142589c239ce00d0531",
-  "size": 1758569,
+  "version": "1.2.54",
+  "notes": "A dropped subtitle never fills the whole timeline: an In/Out longer than 10 seconds is ignored, the subtitle gets its normal length at the playhead.",
+  "bundle": "releases/fxdrop-1.2.54.bundle",
+  "sha256": "4b218e393a68c39f1804cc1074ae3d5be4b6d1b25af92018ee721688c7552872",
+  "size": 1759288,
   "minElectron": "44.0.0",
-  "date": "2026-12-09T13:16:14.187Z",
-  "signature": "3iBRC3shAP5b7O/DO1mn9+37MkOJB0MctjkHTd+sH6xrPAXu4oZJyMRvkYvqB9ztFAVVaGwyGrT6GCvPfoPBBA=="
+  "date": "2026-12-11T08:56:02.869Z",
+  "signature": "EgKkwqGDZrmJjHU1Hve+rWra6CvuaWk7tUtFHM4b49ondIUMXWE+JeLCUSQQbKu8RDAO2LUqo1YSW3IeGoxcCA=="
 }
