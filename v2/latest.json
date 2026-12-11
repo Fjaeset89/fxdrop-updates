@@ -1,10 +1,10 @@
 {
-  "version": "1.2.54",
-  "notes": "A dropped subtitle never fills the whole timeline: an In/Out longer than 10 seconds is ignored, the subtitle gets its normal length at the playhead.",
-  "bundle": "releases/fxdrop-1.2.54.bundle",
-  "sha256": "4b218e393a68c39f1804cc1074ae3d5be4b6d1b25af92018ee721688c7552872",
-  "size": 1759288,
+  "version": "1.2.55",
+  "notes": "FX Drop no longer looks hung when another add-on keeps Premiere busy: it says so within 3 seconds, adds your sound by itself once Premiere is free (once, at the spot you picked), or tells you when you can try again.",
+  "bundle": "releases/fxdrop-1.2.55.bundle",
+  "sha256": "be111263dfafeec3d75810d3f9d3326ed7779d0b912b999d427d3ff8bc32ccf2",
+  "size": 1768049,
   "minElectron": "44.0.0",
-  "date": "2026-12-11T08:56:02.869Z",
-  "signature": "EgKkwqGDZrmJjHU1Hve+rWra6CvuaWk7tUtFHM4b49ondIUMXWE+JeLCUSQQbKu8RDAO2LUqo1YSW3IeGoxcCA=="
+  "date": "2026-12-11T09:59:20.737Z",
+  "signature": "U3KGaXeZRKatlojPftvcPgZNAZW+RbfAUGfTVKgRR2SHPAuv9jfgyc51kBrDYeNxSkksOkn77UEUcK0VGIz5AA=="
 }
