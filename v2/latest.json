@@ -1,10 +1,10 @@
 {
-  "version": "1.2.55",
-  "notes": "FX Drop no longer looks hung when another add-on keeps Premiere busy: it says so within 3 seconds, adds your sound by itself once Premiere is free (once, at the spot you picked), or tells you when you can try again.",
-  "bundle": "releases/fxdrop-1.2.55.bundle",
-  "sha256": "be111263dfafeec3d75810d3f9d3326ed7779d0b912b999d427d3ff8bc32ccf2",
-  "size": 1768049,
+  "version": "1.2.56",
+  "notes": "Paste a YouTube link in the search box: FX Drop downloads it (1080p, 4K, 1440p, 720p or MP3, the whole video or a part like 1:20-2:05) and puts it in a YouTube bin.",
+  "bundle": "releases/fxdrop-1.2.56.bundle",
+  "sha256": "e13df919b83fe55758a4e2aa615207036ec9ef70508089c5921dd5540507f0b4",
+  "size": 1786851,
   "minElectron": "44.0.0",
-  "date": "2026-12-11T09:59:20.737Z",
-  "signature": "U3KGaXeZRKatlojPftvcPgZNAZW+RbfAUGfTVKgRR2SHPAuv9jfgyc51kBrDYeNxSkksOkn77UEUcK0VGIz5AA=="
+  "date": "2026-12-18T10:10:13.583Z",
+  "signature": "9eppjbCuaJWEyd6OgsxLgB7ILzIEJzvpLeh/dOhfSc+cF+x8hxlMaYLFTUlPgrjyrfYV/uD0IcCcC2USabULBw=="
 }
